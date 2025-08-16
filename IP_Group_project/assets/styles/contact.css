@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color:#f6ffde;
+    padding: 20px;
+}
+
+/* Header Navigation */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border-bottom: 1px solid gray; */
+
+}
+
+.logo {
+    width: 5vw;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.navbar a {
+    display: inline-block;
+    padding: 8px 12px;
+    text-decoration: none;       /* Remove underline */
+    color: #333;                 /* Text color */
+    background: none;            /* No background */
+    border: none;                /* No default border */
+    border-bottom: 3px solid transparent; /* Placeholder for hover/active effect */
+    transition: border-color 0.3s ease, color 0.3s ease;
+    font-family: inherit;        /* Match page font */
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    border-bottom-color: #333;   /* Underline on hover */
+    color: #000;                 /* Darken text on hover */
+}
+
+/* Active link */
+.navbar a.active {
+    border-bottom-color: #333;   /* Keep underline */
+    font-weight: bold;           /* Highlight text */
+}
+.login-btn {
+
+    padding: 8px 12px;
+    background: none;
+    border-radius: 15px;
+}
+
+main h1 {
+  margin-bottom: 20px;
+}
+
+.route {
+  font-family: monospace;
+  font-size: 0.9em;
+  color: gray;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+}
+
+.contact-item {
+  background-color: #ccc;
+  padding: 15px;
+  border-radius: 5px;
+}

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>Choose your favorite color:</p>
+<input type="radio" id="red" name="fav_color" value="red">
+<label for="red">Red</label><br>
+
+<input type="radio" id="blue" name="fav_color" value="blue">
+<label for="blue">Blue</label><br>
+
+<input type="radio" id="green" name="fav_color" value="green" placeholder="kbie">
+<label for="green">Green</label>
+<br><br><br>
+
+
+<p>Select your interests (check all that apply):</p>
+<input type="checkbox" id="sports" name="interests" value="sports">
+<label for="sports">Sports</label><br>
+
+<input type="checkbox" id="reading" name="interests" value="reading">
+<label for="reading">Reading</label><br>
+
+<input type="checkbox" id="music" name="interests" value="music">
+<label for="music">Music</label>
+<br><br>
+
+
+<h1>Single selection</h1>
+<label for="country">Select your country:</label>
+<select id="country" name="user_country">
+  <option value="">--Please choose an option--</option> <option value="usa">United States</option>
+  <option value="canada">Canada</option>
+  <option value="uk">United Kingdom</option>
+  <option value="ethiopia">Ethiopia</option>
+</select><br><br><br>
+
+
+<h1>Multiplel selection</h1>
+<label for="fruits">Select your favorite fruits (hold Ctrl/Cmd to select multiple):</label>
+<select id="fruits" name="fav_fruits" multiple size="4">
+  <option value="apple">Apple</option>
+  <option value="banana">Banana</option>
+  <option value="orange">Orange</option>
+  <option value="grape">Grape</option>
+  <option value="kiwi">Kiwi</option>
+</select>
+</body>
+</html>

@@ -1,0 +1,72 @@
+
+
+/* --- Attribute Selectors --- */
+
+/* Selects all elements that have a 'target' attribute with the value '_blank' */
+a[target="_blank"] {
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Selects all elements that have an 'href' attribute that starts with 'https' */
+a[href^="https"] {
+    text-decoration: underline;
+    font-style: italic;
+}
+
+/* Selects input elements where the 'type' attribute is exactly 'text' */
+input[type="text"] {
+    color: #28a745;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+/* Selects input elements that have a 'checked' attribute */
+input[checked] {
+    accent-color: #28a745;
+}
+
+/* --- Pseudo-class Selectors --- */
+
+/* Styles links when the user hovers over them */
+a:hover {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+/* Styles a paragraph that is the first child of its parent */
+p:first-child {
+    font-weight: bolder;
+    color: aqua;
+    background-color: chartreuse;
+}
+
+/* Styles the checkbox when it is in a checked state */
+input:checked + label {
+    font-weight: bold;
+}
+
+/* --- Pseudo-element Selectors --- */
+
+/* Styles the first line of the main element's content */
+main p::first-line {
+    font-variant: small-caps;
+    color: #6c757d;
+}
+
+/* Inserts content before the `main h1` header */
+h1::before {
+    content: "🚀 ";
+}
+
+/* Styles the placeholder text of input fields */
+input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+h1[align="center"]{
+    color: #d9534f;
+    background-color: chartreuse;
+}

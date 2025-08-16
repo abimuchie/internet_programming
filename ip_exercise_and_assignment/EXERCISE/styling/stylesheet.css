@@ -1,0 +1,64 @@
+*{
+    /* background-color: aquamarine; */
+    margin: 0.5rem;
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-size: large;
+    font-style: oblique;
+    color: black;
+}
+.header{
+    color: black;
+    background-color: brown;
+    text-align: center;
+    padding-right: 1rem;
+    font-weight: bolder;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.con{
+    font-size: xx-large;
+    color: chocolate;
+    /* text-align: center; */
+}
+
+.main{
+    background-color: yellowgreen;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    font-synthesis-weight: 450px;
+}
+
+.footer{
+    background-color: aqua;
+    border-radius: 25px;
+    font-size:large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+
+}
+
+p.header{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+}
+
+ul>li{
+    color: blueviolet;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+ol>li{
+    color: coral;
+    font-size: larger;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
